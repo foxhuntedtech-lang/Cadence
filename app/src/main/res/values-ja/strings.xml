@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="accessibility_service_label">Cadence — マインドフルな一呼吸</string>
+    <string name="accessibility_service_description">選択したアプリの起動のみを検知し、短い深呼吸の画面を表示します。100%オフラインで動作し、画面のテキストやパスワードを読み取ることは一切ありません。</string>
+
+    <string name="nav_overview">概要</string>
+    <string name="nav_apps">アプリ</string>
+    <string name="nav_settings">設定</string>
+
+    <string name="header_time_label">時刻</string>
+    <string name="status_active">保護有効</string>
+    <string name="status_paused">一時停止中</string>
+    <string name="btn_test_pause">呼吸を試す</string>
+    <string name="bento_pulse_title">1日のリズム</string>
+    <string name="metric_pauses">一時停止</string>
+    <string name="metric_avoided">回避</string>
+    <string name="metric_guarded">保護対象</string>
+    <string name="unit_today">今日</string>
+    <string name="unit_apps_selected">選択中</string>
+
+    <string name="bento_mindful_title">マインドフル率</string>
+    <string name="bento_mindful_subtitle">抑えた衝動</string>
+    <string name="bento_total_avoided">累計 %1$d 回回避</string>
+
+    <string name="bento_weekly_title">7日間レポート</string>
+    <string name="bento_weekly_subtitle">呼吸と意識的な終了</string>
+    <string name="bento_weekly_pill">7日間</string>
+
+    <string name="bento_top_apps_title">保護アプリの記録</string>
+    <string name="bento_top_apps_empty">ついつい開いてしまうアプリを選択して記録を始めましょう。</string>
+    <string name="bento_choose_apps">アプリを選択</string>
+    <string name="bento_app_stat">%1$d回停止 · %2$d回回避</string>
+    <string name="bento_mode_timed">%1$d分セッション</string>
+    <string name="bento_mode_while_open">閉じるまで</string>
+
+    <string name="perm_system_ready">システム接続済み · 100% 稼働中</string>
+    <string name="perm_setup_needed">初期設定が必要です</string>
+    <string name="perm_reconnect_needed">ユーザー補助の再接続を推奨</string>
+    <string name="perm_acc_title">1. ユーザー補助サービス</string>
+    <string name="perm_acc_desc">対象アプリの起動を検知して深呼吸画面を表示します。</string>
+    <string name="perm_acc_reconnect_desc">設定で有効ですが接続待機中です。更新直後は一度オフにして再度オンにしてください。</string>
+    <string name="perm_overlay_title">2. 他のアプリの上に重ねて表示</string>
+    <string name="perm_overlay_desc">Android 14 / 15 で遅延なく即座に画面を表示します。</string>
+    <string name="btn_enable">有効化</string>
+    <string name="btn_reconnect">再接続</string>
+    <string name="btn_allow">許可</string>
+    <string name="restricted_help_title">Android 13以降で「制限付き設定」と出る場合</string>
+    <string name="restricted_help_steps">1. 下の「アプリ情報を開く」をタップします。\n2. 右上のメニュー（⋮）から「制限付き設定を許可」を選択します。\n3. ユーザー補助に戻り、Cadenceを有効にします。</string>
+    <string name="btn_open_app_info">アプリ情報を開く</string>
+
+    <string name="apps_title">保護対象のアプリ</string>
+    <string name="apps_subtitle">無制限に選択可能 · 設定と電話アプリは除外されます</string>
+    <string name="apps_search_hint">アプリを検索…</string>
+    <string name="apps_filter_all">すべて (%1$d)</string>
+    <string name="apps_filter_active">有効 (%1$d)</string>
+    <string name="apps_loading">アプリを読み込み中…</string>
+    <string name="apps_empty_active">有効なアプリがまだありません。</string>
+    <string name="apps_empty_search">一致するアプリが見つかりません。</string>
+    <string name="apps_attempts_today">今日 %1$d 回停止</string>
+
+    <string name="settings_title">Cadence 設定</string>
+    <string name="settings_access_section">深呼吸後のアクセスモード</string>
+    <string name="mode_timed_title">時間制限セッション</string>
+    <string name="mode_timed_desc">指定時間のみ許可し、時間終了時に再び深呼吸を表示します。</string>
+    <string name="mode_timed_default_label">デフォルト時間</string>
+    <string name="mode_timed_revoke_exit">アプリを閉じたらすぐに再ロックする</string>
+    <string name="mode_open_title">開いている間は自由</string>
+    <string name="mode_open_desc">使用中は中断せず、アプリを閉じて再度開くときに深呼吸を求めます。</string>
+    <string name="mode_open_grace_label">終了後の猶予時間（共有やカメラ起動時の誤ロック防止）</string>
+    <string name="unit_min_short">%1$d分</string>
+    <string name="unit_sec_short">%1$d秒</string>
+
+    <string name="settings_breath_section">呼吸のケイデンス</string>
+    <string name="breath_duration_label">1回の呼吸時間</string>
+    <string name="breath_cycles_label">呼吸サイクル数</string>
+    <string name="breath_cycles_item">%1$d回</string>
+    <string name="breath_haptic_title">やさしい触覚フィードバック</string>
+    <string name="breath_haptic_desc">吸う・吐くの切り替えを微細な振動でガイド</string>
+    <string name="breath_prompt_label">問いかけの言葉</string>
+    <string name="sculpture_palette_label">3Dスカルプチャー配色</string>
+    <string name="palette_violet">アブストラクト・バイオレット</string>
+    <string name="palette_sage">ミネラル・セージ</string>
+    <string name="palette_chrome">モノリス・クローム</string>
+    <string name="phase_word_inhale">INHALE</string>
+    <string name="phase_word_hold">HOLD</string>
+    <string name="phase_word_exhale">EXHALE</string>
+    <string name="phase_word_ready">PAUSE</string>
+    <string name="sculpture_drag_hint">INTERACTIVE 3D · ドラッグで回転</string>
+    <string name="default_reflective_prompt">目的があって開きますか？それとも習慣ですか？</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_reset_default">リセット</string>
+
+    <string name="donate_card_tag">OPEN SOURCE · %1$s</string>
+    <string name="donate_card_title">Cadence を支援する</string>
+    <string name="donate_card_desc">Cadence は完全無料・広告なし・オフラインのオープンソースアプリです。集中力の回復に役立ったら、PayPal で開発を支援していただけると嬉しいです。</string>
+    <string name="btn_donate_paypal">PayPal で寄付する</string>
+    <string name="btn_github_repo">GitHub ソース</string>
+    <string name="btn_send_feedback">フィードバック・不具合を送信</string>
+
+    <string name="preview_badge">プレビュー</string>
+    <string name="preview_app_name">サンプルアプリ</string>
+    <string name="time_up_badge">制限時間が終了しました</string>
+    <string name="phase_inhale">ゆっくり息を吸って…</string>
+    <string name="phase_hold">少し止めて…</string>
+    <string name="phase_exhale">ゆっくり息を吐いて…</string>
+    <string name="cycle_progress">CYCLE 0%1$d / 0%2$d</string>
+    <string name="stat_pauses_today">今日の停止</string>
+    <string name="stat_avoided_today">今日の回避</string>
+    <string name="choose_session_time">続行する場合の利用時間</string>
+    <string name="while_open_caption">%1$s を開いている間のみ有効</string>
+    <string name="btn_close_preview">プレビューを閉じる</string>
+    <string name="btn_exit_app_now">%1$s を終了する</string>
+    <string name="btn_dont_open_app">%1$s を開かない</string>
+    <string name="btn_continue_preview">続行をシミュレート%1$s</string>
+    <string name="btn_continue_app">%1$s を開く%2$s</string>
+    <string name="complete_breath_hint">深呼吸を完了するとロック解除できます</string>
+</resources>

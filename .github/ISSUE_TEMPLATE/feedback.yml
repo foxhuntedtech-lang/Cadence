@@ -1,0 +1,18 @@
+name: 💬 Feedback / Suggestion
+description: Share feedback, ideas, or improvements for Cadence
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Your feedback or idea / Tu comentario o sugerencia
+      description: Tell us what you like, what could feel better, or any feature idea.
+      placeholder: Write your feedback here...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: App & Device Info
+      placeholder: Cadence v1.2.0 · Android 15

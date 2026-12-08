@@ -1,0 +1,23 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# Private signing keys (NEVER commit these to GitHub)
+*.jks
+*.keystore
+keystore.properties
+
+# Compiled packages
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="accessibility_service_label">Cadence — 의식적인 멈춤</string>
+    <string name="accessibility_service_description">선택한 앱이 열릴 때만 감지하여 짧은 호흡 화면을 표시합니다. 100% 오프라인 및 개인정보 보호: 화면 텍스트나 비밀번호를 절대 읽지 않습니다.</string>
+
+    <string name="nav_overview">개요</string>
+    <string name="nav_apps">앱</string>
+    <string name="nav_settings">설정</string>
+
+    <string name="header_time_label">시간</string>
+    <string name="status_active">보호 활성화됨</string>
+    <string name="status_paused">보호 일시중지됨</string>
+    <string name="btn_test_pause">호흡 테스트</string>
+    <string name="bento_pulse_title">일일 리듬</string>
+    <string name="metric_pauses">멈춤</string>
+    <string name="metric_avoided">회피함</string>
+    <string name="metric_guarded">보호 앱</string>
+    <string name="unit_today">오늘</string>
+    <string name="unit_apps_selected">활성 앱</string>
+
+    <string name="bento_mindful_title">집중 유지율</string>
+    <string name="bento_mindful_subtitle">멈춘 충동</string>
+    <string name="bento_total_avoided">누적 %1$d회 회피</string>
+
+    <string name="bento_weekly_title">7일 리포트</string>
+    <string name="bento_weekly_subtitle">호흡 및 의식적 닫기</string>
+    <string name="bento_weekly_pill">7일</string>
+
+    <string name="bento_top_apps_title">보호 활동</string>
+    <string name="bento_top_apps_empty">습관적으로 여는 앱을 선택하여 의식적인 멈춤을 기록해 보세요.</string>
+    <string name="bento_choose_apps">앱 선택</string>
+    <string name="bento_app_stat">%1$d회 멈춤 · %2$d회 회피</string>
+    <string name="bento_mode_timed">%1$d분 세션</string>
+    <string name="bento_mode_while_open">닫을 때까지</string>
+
+    <string name="perm_system_ready">시스템 연결됨 · 100% 작동 중</string>
+    <string name="perm_setup_needed">초기 설정 필요</string>
+    <string name="perm_reconnect_needed">접근성 서비스 재연결 권장</string>
+    <string name="perm_acc_title">1. 접근성 서비스</string>
+    <string name="perm_acc_desc">선택한 앱 실행을 감지하여 호흡 화면을 띄웁니다.</string>
+    <string name="perm_acc_reconnect_desc">설정에서 켜져 있으나 연결 대기 중입니다. 업데이트 직후라면 한 번 껐다가 다시 켜주세요.</string>
+    <string name="perm_overlay_title">2. 다른 앱 위에 표시</string>
+    <string name="perm_overlay_desc">Android 14 및 15에서 지연 없이 즉시 화면을 표시합니다.</string>
+    <string name="btn_enable">활성화</string>
+    <string name="btn_reconnect">재연결</string>
+    <string name="btn_allow">허용</string>
+    <string name="restricted_help_title">Android 13+에서 ‘제한된 설정’이 표시되나요?</string>
+    <string name="restricted_help_steps">1. 아래 ‘앱 정보 열기’를 탭하세요.\n2. 오른쪽 상단 메뉴(⋮)에서 ‘제한된 설정 허용’을 선택하세요.\n3. 접근성 설정으로 돌아가 Cadence를 켜세요.</string>
+    <string name="btn_open_app_info">앱 정보 열기</string>
+
+    <string name="apps_title">보호 중인 앱</string>
+    <string name="apps_subtitle">무제한 선택 가능 · 시스템 설정 및 전화 앱은 제외됨</string>
+    <string name="apps_search_hint">앱 검색…</string>
+    <string name="apps_filter_all">전체 (%1$d)</string>
+    <string name="apps_filter_active">활성 (%1$d)</string>
+    <string name="apps_loading">설치된 앱 불러오는 중…</string>
+    <string name="apps_empty_active">아직 선택된 앱이 없습니다.</string>
+    <string name="apps_empty_search">일치하는 앱이 없습니다.</string>
+    <string name="apps_attempts_today">오늘 %1$d회 멈춤</string>
+
+    <string name="settings_title">Cadence 설정</string>
+    <string name="settings_access_section">호흡 후 허용 모드</string>
+    <string name="mode_timed_title">시간 제한 세션</string>
+    <string name="mode_timed_desc">정해진 시간 동안 사용을 허용하고 시간이 끝나면 다시 호흡 화면을 표시합니다.</string>
+    <string name="mode_timed_default_label">기본 시간</string>
+    <string name="mode_timed_revoke_exit">앱에서 나가면 즉시 다시 잠그기</string>
+    <string name="mode_open_title">열려 있는 동안 자유 사용</string>
+    <string name="mode_open_desc">앱을 사용하는 동안 방해하지 않으며, 나갔다가 다시 열 때 호흡을 요청합니다.</string>
+    <string name="mode_open_grace_label">종료 유예 시간 (공유/카메라 전환 시 재잠금 방지)</string>
+    <string name="unit_min_short">%1$d분</string>
+    <string name="unit_sec_short">%1$d초</string>
+
+    <string name="settings_breath_section">호흡 케이던스</string>
+    <string name="breath_duration_label">호흡 주기 시간</string>
+    <string name="breath_cycles_label">호흡 횟수</string>
+    <string name="breath_cycles_item">%1$d회</string>
+    <string name="breath_haptic_title">부드러운 햅틱 진동</string>
+    <string name="breath_haptic_desc">들숨과 날숨 전환 시 미세한 진동 안내</string>
+    <string name="breath_prompt_label">성찰 문구</string>
+    <string name="sculpture_palette_label">3D 조형물 테마</string>
+    <string name="palette_violet">추상 바이올렛</string>
+    <string name="palette_sage">미네랄 세이지</string>
+    <string name="palette_chrome">모놀리스 크롬</string>
+    <string name="phase_word_inhale">INHALE</string>
+    <string name="phase_word_hold">HOLD</string>
+    <string name="phase_word_exhale">EXHALE</string>
+    <string name="phase_word_ready">PAUSE</string>
+    <string name="sculpture_drag_hint">INTERACTIVE 3D · 드래그하여 회전</string>
+    <string name="default_reflective_prompt">분명한 목적으로 여시나요, 아니면 습관인가요?</string>
+    <string name="btn_save">저장</string>
+    <string name="btn_reset_default">초기화</string>
+
+    <string name="donate_card_tag">OPEN SOURCE · %1$s</string>
+    <string name="donate_card_title">Cadence 후원하기</string>
+    <string name="donate_card_desc">Cadence는 100%% 무료, 무광고, 오프라인 오픈소스 앱입니다. 집중력을 되찾는 데 도움이 되었다면 PayPal로 개발을 응원해 주세요.</string>
+    <string name="btn_donate_paypal">PayPal로 후원하기</string>
+    <string name="btn_github_repo">GitHub 소스</string>
+    <string name="btn_send_feedback">피드백 보내기 / 버그 제보</string>
+
+    <string name="preview_badge">멈춤 미리보기</string>
+    <string name="preview_app_name">예시 앱</string>
+    <string name="time_up_badge">세션 시간이 종료되었습니다</string>
+    <string name="phase_inhale">천천히 들이마시세요…</string>
+    <string name="phase_hold">잠시 멈추세요…</string>
+    <string name="phase_exhale">부드럽게 내쉬세요…</string>
+    <string name="cycle_progress">CYCLE 0%1$d / 0%2$d</string>
+    <string name="stat_pauses_today">오늘 멈춤</string>
+    <string name="stat_avoided_today">오늘 회피</string>
+    <string name="choose_session_time">계속할 경우 사용 시간</string>
+    <string name="while_open_caption">%1$s 앱이 열려 있는 동안만 허용됨</string>
+    <string name="btn_close_preview">미리보기 닫기</string>
+    <string name="btn_exit_app_now">지금 %1$s 닫기</string>
+    <string name="btn_dont_open_app">%1$s 열지 않기</string>
+    <string name="btn_continue_preview">계속 시뮬레이션%1$s</string>
+    <string name="btn_continue_app">%1$s 계속 열기%2$s</string>
+    <string name="complete_breath_hint">잠금을 해제하려면 호흡을 완료하세요</string>
+</resources>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="accessibility_service_label">Cadence — Pausa Consciente</string>
+    <string name="accessibility_service_description">Detecta únicamente cuándo abres una aplicación seleccionada para mostrarte una breve pausa de respiración. 100 % privada y sin internet: nunca lee textos en pantalla ni contraseñas.</string>
+
+    <string name="nav_overview">Resumen</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="header_time_label">Hora</string>
+    <string name="status_active">Protección activa</string>
+    <string name="status_paused">Protección en pausa</string>
+    <string name="btn_test_pause">Probar pausa</string>
+    <string name="bento_pulse_title">Ritmo diario</string>
+    <string name="metric_pauses">Pausas</string>
+    <string name="metric_avoided">Evitadas</string>
+    <string name="metric_guarded">Protegidas</string>
+    <string name="unit_today">hoy</string>
+    <string name="unit_apps_selected">apps activas</string>
+
+    <string name="bento_mindful_title">Tasa consciente</string>
+    <string name="bento_mindful_subtitle">Impulsos frenados</string>
+    <string name="bento_total_avoided">%1$d evitadas en total</string>
+
+    <string name="bento_weekly_title">Reporte de 7 días</string>
+    <string name="bento_weekly_subtitle">Pausas y cierres conscientes</string>
+    <string name="bento_weekly_pill">7 días</string>
+
+    <string name="bento_top_apps_title">Actividad protegida</string>
+    <string name="bento_top_apps_empty">Selecciona tus aplicaciones distractivas para empezar a medir tus pausas conscientes.</string>
+    <string name="bento_choose_apps">Elegir apps</string>
+    <string name="bento_app_stat">%1$d pausas · %2$d evitadas</string>
+    <string name="bento_mode_timed">Sesión %1$d min</string>
+    <string name="bento_mode_while_open">Al cerrar</string>
+
+    <string name="perm_system_ready">Sistema conectado · 100 % activo</string>
+    <string name="perm_setup_needed">Configuración inicial requerida</string>
+    <string name="perm_reconnect_needed">Reconexión de Accesibilidad recomendada</string>
+    <string name="perm_acc_title">1. Servicio de Accesibilidad</string>
+    <string name="perm_acc_desc">Detecta cuándo abres una app elegida para lanzar el ejercicio de respiración.</string>
+    <string name="perm_acc_reconnect_desc">Marcado en ajustes pero esperando conexión. Desactiva y reactiva el interruptor una vez si acabas de actualizar.</string>
+    <string name="perm_overlay_title">2. Mostrar sobre otras apps</string>
+    <string name="perm_overlay_desc">Garantiza apertura instantánea sin demoras en Android 14 y 15.</string>
+    <string name="btn_enable">Activar</string>
+    <string name="btn_reconnect">Reconectar</string>
+    <string name="btn_allow">Permitir</string>
+    <string name="restricted_help_title">¿Aparece «Ajuste restringido» en Android 13+?</string>
+    <string name="restricted_help_steps">1. Pulsa «Abrir info de la app» abajo.\n2. Toca el menú de 3 puntos (⋮) arriba a la derecha (o baja al final) y elige «Permitir ajustes restringidos».\n3. Regresa a Accesibilidad y activa Cadence.</string>
+    <string name="btn_open_app_info">Abrir info de la app</string>
+
+    <string name="apps_title">Aplicaciones protegidas</string>
+    <string name="apps_subtitle">Selección ilimitada · Ajustes y Teléfono permanecen protegidos</string>
+    <string name="apps_search_hint">Buscar aplicación…</string>
+    <string name="apps_filter_all">Todas (%1$d)</string>
+    <string name="apps_filter_active">Activas (%1$d)</string>
+    <string name="apps_loading">Cargando aplicaciones instaladas…</string>
+    <string name="apps_empty_active">Aún no has activado aplicaciones.</string>
+    <string name="apps_empty_search">No se encontraron aplicaciones.</string>
+    <string name="apps_attempts_today">%1$d pausas hoy</string>
+
+    <string name="settings_title">Configuración de Cadence</string>
+    <string name="settings_access_section">Modo de acceso tras respirar</string>
+    <string name="mode_timed_title">Sesión con tiempo límite</string>
+    <string name="mode_timed_desc">Otorga acceso temporal y vuelve a lanzar la respiración en cuanto termina el tiempo.</string>
+    <string name="mode_timed_default_label">Duración predeterminada</string>
+    <string name="mode_timed_revoke_exit">Bloquear de nuevo también al salir de la app</string>
+    <string name="mode_open_title">Libre mientras siga abierta</string>
+    <string name="mode_open_desc">Sin interrupciones mientras sigas dentro; vuelve a pedirte respirar cuando salgas.</string>
+    <string name="mode_open_grace_label">Margen al salir (evita bloqueos al compartir o abrir cámara)</string>
+    <string name="unit_min_short">%1$d min</string>
+    <string name="unit_sec_short">%1$ds</string>
+
+    <string name="settings_breath_section">Cadencia de respiración</string>
+    <string name="breath_duration_label">Duración por ciclo</string>
+    <string name="breath_cycles_label">Ciclos de respiración</string>
+    <string name="breath_cycles_item">%1$d× ciclo</string>
+    <string name="breath_haptic_title">Pulso háptico táctil</string>
+    <string name="breath_haptic_desc">Vibración sutil de guía al inhalar y exhalar</string>
+    <string name="breath_prompt_label">Frase reflexiva</string>
+    <string name="sculpture_palette_label">Paleta de escultura 3D</string>
+    <string name="palette_violet">Violeta Abstracto</string>
+    <string name="palette_sage">Salvia Mineral</string>
+    <string name="palette_chrome">Cromo Monolito</string>
+    <string name="phase_word_inhale">INHALA</string>
+    <string name="phase_word_hold">SOSTÉN</string>
+    <string name="phase_word_exhale">EXHALA</string>
+    <string name="phase_word_ready">PAUSA</string>
+    <string name="sculpture_drag_hint">3D INTERACTIVO · DESLIZA PARA GIRAR</string>
+    <string name="default_reflective_prompt">¿Entras con un propósito o por costumbre?</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_reset_default">Restablecer</string>
+
+    <string name="donate_card_tag">OPEN SOURCE · %1$s</string>
+    <string name="donate_card_title">Apoyar Cadence</string>
+    <string name="donate_card_desc">Cadence es 100 %% gratuita, sin anuncios y sin conexión. Si te ayuda a recuperar tu tiempo y enfoque, puedes apoyar el proyecto vía PayPal.</string>
+    <string name="btn_donate_paypal">Donar con PayPal</string>
+    <string name="btn_github_repo">Código en GitHub</string>
+    <string name="btn_send_feedback">Enviar feedback o sugerencia</string>
+
+    <string name="preview_badge">Vista previa de pausa</string>
+    <string name="preview_app_name">App de ejemplo</string>
+    <string name="time_up_badge">Tiempo de sesión agotado</string>
+    <string name="phase_inhale">Inhala lentamente…</string>
+    <string name="phase_hold">Sostén con calma…</string>
+    <string name="phase_exhale">Exhala suavemente…</string>
+    <string name="cycle_progress">CICLO 0%1$d / 0%2$d</string>
+    <string name="stat_pauses_today">pausas hoy</string>
+    <string name="stat_avoided_today">evitadas hoy</string>
+    <string name="choose_session_time">Duración de la sesión si continúas</string>
+    <string name="while_open_caption">Desbloqueada solo mientras %1$s siga abierta</string>
+    <string name="btn_close_preview">Cerrar vista previa</string>
+    <string name="btn_exit_app_now">Salir de %1$s ahora</string>
+    <string name="btn_dont_open_app">No abrir %1$s</string>
+    <string name="btn_continue_preview">Simular continuar%1$s</string>
+    <string name="btn_continue_app">Continuar a %1$s%2$s</string>
+    <string name="complete_breath_hint">Completa el ciclo de respiración para desbloquear</string>
+</resources>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="accessibility_service_label">Cadence — 正念停顿</string>
+    <string name="accessibility_service_description">仅在您打开所选应用时进行检测，以显示简短的深呼吸停顿。100% 离线与隐私保护：绝不读取屏幕文本或密码。</string>
+
+    <string name="nav_overview">概览</string>
+    <string name="nav_apps">应用</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="header_time_label">时间</string>
+    <string name="status_active">守护已开启</string>
+    <string name="status_paused">守护已暂停</string>
+    <string name="btn_test_pause">测试停顿</string>
+    <string name="bento_pulse_title">每日节律</string>
+    <string name="metric_pauses">停顿</string>
+    <string name="metric_avoided">已克制</string>
+    <string name="metric_guarded">守护中</string>
+    <string name="unit_today">今日</string>
+    <string name="unit_apps_selected">个活跃应用</string>
+
+    <string name="bento_mindful_title">正念克制率</string>
+    <string name="bento_mindful_subtitle">已拦截冲动</string>
+    <string name="bento_total_avoided">累计克制 %1$d 次</string>
+
+    <string name="bento_weekly_title">7日报告</string>
+    <string name="bento_weekly_subtitle">深呼吸与主动退出</string>
+    <string name="bento_weekly_pill">7天</string>
+
+    <string name="bento_top_apps_title">受守护动态</string>
+    <string name="bento_top_apps_empty">选择容易分心的应用，开始记录您的正念停顿。</string>
+    <string name="bento_choose_apps">选择应用</string>
+    <string name="bento_app_stat">%1$d 次停顿 · %2$d 次克制</string>
+    <string name="bento_mode_timed">%1$d 分钟限时</string>
+    <string name="bento_mode_while_open">退出即锁</string>
+
+    <string name="perm_system_ready">系统已连接 · 100% 正常运行</string>
+    <string name="perm_setup_needed">需要完成初始设置</string>
+    <string name="perm_reconnect_needed">建议重新连接无障碍服务</string>
+    <string name="perm_acc_title">1. 无障碍服务</string>
+    <string name="perm_acc_desc">检测所选应用的启动并触发深呼吸练习。</string>
+    <string name="perm_acc_reconnect_desc">设置中已开启但等待系统绑定。若刚更新过安装包，请关闭并重新打开一次开关。</string>
+    <string name="perm_overlay_title">2. 显示在其他应用上层</string>
+    <string name="perm_overlay_desc">确保在 Android 14 和 15 上零延迟弹出。</string>
+    <string name="btn_enable">去开启</string>
+    <string name="btn_reconnect">重连</string>
+    <string name="btn_allow">允许</string>
+    <string name="restricted_help_title">Android 13+ 提示“受限制的设置”？</string>
+    <string name="restricted_help_steps">1. 点击下方“打开应用信息”。\n2. 点击右上角菜单（⋮）并选择“允许受限制的设置”。\n3. 返回无障碍设置并开启 Cadence。</string>
+    <string name="btn_open_app_info">打开应用信息</string>
+
+    <string name="apps_title">受守护的应用</string>
+    <string name="apps_subtitle">无数量限制 · 系统设置与电话始终受保护</string>
+    <string name="apps_search_hint">搜索应用…</string>
+    <string name="apps_filter_all">全部 (%1$d)</string>
+    <string name="apps_filter_active">已启用 (%1$d)</string>
+    <string name="apps_loading">正在加载已安装的应用…</string>
+    <string name="apps_empty_active">尚未选择任何应用。</string>
+    <string name="apps_empty_search">未找到匹配的应用。</string>
+    <string name="apps_attempts_today">今日停顿 %1$d 次</string>
+
+    <string name="settings_title">Cadence 配置</string>
+    <string name="settings_access_section">深呼吸后的放行模式</string>
+    <string name="mode_timed_title">限时使用会话</string>
+    <string name="mode_timed_desc">允许限时使用，时间耗尽时立即重新弹出深呼吸提醒。</string>
+    <string name="mode_timed_default_label">默认时长</string>
+    <string name="mode_timed_revoke_exit">离开应用时也立即重新锁定</string>
+    <string name="mode_open_title">保持打开期间自由使用</string>
+    <string name="mode_open_desc">留在应用内时不打扰，退出应用后再次打开时重新深呼吸。</string>
+    <string name="mode_open_grace_label">退出宽限时间（避免调用相机或分享菜单时误锁）</string>
+    <string name="unit_min_short">%1$d 分钟</string>
+    <string name="unit_sec_short">%1$d 秒</string>
+
+    <string name="settings_breath_section">呼吸节律</string>
+    <string name="breath_duration_label">单次呼吸时长</string>
+    <string name="breath_cycles_label">呼吸循环次数</string>
+    <string name="breath_cycles_item">%1$d 次循环</string>
+    <string name="breath_haptic_title">轻柔触觉反馈</string>
+    <string name="breath_haptic_desc">吸气与呼气切换时提供细腻振动引导</string>
+    <string name="breath_prompt_label">反思提示语</string>
+    <string name="sculpture_palette_label">3D 雕塑配色</string>
+    <string name="palette_violet">抽象紫罗兰</string>
+    <string name="palette_sage">矿物鼠尾草</string>
+    <string name="palette_chrome">黑曜铬金属</string>
+    <string name="phase_word_inhale">INHALE</string>
+    <string name="phase_word_hold">HOLD</string>
+    <string name="phase_word_exhale">EXHALE</string>
+    <string name="phase_word_ready">PAUSE</string>
+    <string name="sculpture_drag_hint">交互式 3D · 拖动可旋转</string>
+    <string name="default_reflective_prompt">你是带着明确目的打开，还是出于习惯？</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_reset_default">重置</string>
+
+    <string name="donate_card_tag">OPEN SOURCE · %1$s</string>
+    <string name="donate_card_title">支持 Cadence</string>
+    <string name="donate_card_desc">Cadence 100%% 免费、无广告且完全离线开源。如果它帮助您找回了专注与时间，欢迎通过 PayPal 支持独立开发。</string>
+    <string name="btn_donate_paypal">通过 PayPal 捐赠</string>
+    <string name="btn_github_repo">GitHub 源码</string>
+    <string name="btn_send_feedback">发送反馈或建议</string>
+
+    <string name="preview_badge">停顿预览</string>
+    <string name="preview_app_name">示例应用</string>
+    <string name="time_up_badge">本次使用时间已到</string>
+    <string name="phase_inhale">缓缓吸气…</string>
+    <string name="phase_hold">轻柔屏息…</string>
+    <string name="phase_exhale">慢慢呼气…</string>
+    <string name="cycle_progress">CYCLE 0%1$d / 0%2$d</string>
+    <string name="stat_pauses_today">今日停顿</string>
+    <string name="stat_avoided_today">今日克制</string>
+    <string name="choose_session_time">若继续进入的使用时长</string>
+    <string name="while_open_caption">仅在 %1$s 保持打开期间免锁</string>
+    <string name="btn_close_preview">关闭预览</string>
+    <string name="btn_exit_app_now">立即退出 %1$s</string>
+    <string name="btn_dont_open_app">不打开 %1$s</string>
+    <string name="btn_continue_preview">模拟继续进入%1$s</string>
+    <string name="btn_continue_app">继续打开 %1$s%2$s</string>
+    <string name="complete_breath_hint">完成深呼吸循环即可解锁</string>
+</resources>

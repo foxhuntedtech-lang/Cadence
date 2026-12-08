@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Matte dark dial plate -->
+    <path
+        android:fillAlpha="0.88"
+        android:fillColor="#121513"
+        android:pathData="M54,54m-29,0a29,29 0,1 1,58 0a29,29 0,1 1,-58 0" />
+
+    <!-- Outer 1dp architectural bezel -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-29,0a29,29 0,1 1,58 0a29,29 0,1 1,-58 0"
+        android:strokeColor="#2C352E"
+        android:strokeWidth="0.8" />
+
+    <!-- Active Pale-Sage cadence sector arc (0 deg to +60 deg) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,25 A29,29 0 0,1 79.11,39.5"
+        android:strokeColor="#DCE7DC"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.65" />
+
+    <!-- Secondary radial micro-ticks -->
+    <path
+        android:pathData="M60.21,30.82L60.99,27.92 M67.50,30.62L66.00,33.21 M70.97,37.03L73.09,34.91 M74.79,42.00L77.38,40.50 M77.18,47.79L80.08,47.01 M77.18,60.21L80.08,60.99 M74.79,66.00L77.38,67.50 M70.97,70.97L73.09,73.09 M66.00,74.79L67.50,77.38 M60.21,77.18L60.99,80.08 M47.79,77.18L47.01,80.08 M42.00,74.79L40.50,77.38 M37.03,70.97L34.91,73.09 M33.21,66.00L30.62,67.50 M30.82,60.21L27.92,60.99 M30.82,47.79L27.92,47.01 M33.21,42.00L30.62,40.50 M37.03,37.03L34.91,34.91 M42.00,33.21L40.50,30.62 M47.79,30.82L47.01,27.92"
+        android:strokeAlpha="0.55"
+        android:strokeColor="#8F9F91"
+        android:strokeLineCap="round"
+        android:strokeWidth="0.65" />
+
+    <!-- Cardinal calibration ticks -->
+    <path
+        android:pathData="M54,26.8L54,31.2 M81.2,54L76.8,54 M54,81.2L54,76.8 M26.8,54L31.2,54"
+        android:strokeColor="#DCE7DC"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.35" />
+
+    <!-- Inner technical reticle circle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-19.2,0a19.2,19.2 0,1 1,38.4 0a19.2,19.2 0,1 1,-38.4 0"
+        android:strokeAlpha="0.5"
+        android:strokeColor="#38433A"
+        android:strokeWidth="0.7" />
+
+    <!-- Layered Cadence Isometric Geometric Mark at Center -->
+    <!-- Back outlined tilted parallelogram -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45.5,43.5 L57.5,43.5 L53.0,63.5 L41.0,63.5 Z"
+        android:strokeColor="#95A697"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.25" />
+
+    <!-- Front solid Pale Sage-Mint (#DCE7DC) offset geometric block -->
+    <path
+        android:fillColor="#DCE7DC"
+        android:pathData="M54.2,47.0 L66.2,47.0 L62.3,61.8 L50.3,61.8 Z" />
+
+    <!-- Micro index node at +60 deg on outer bezel -->
+    <path
+        android:fillColor="#DCE7DC"
+        android:pathData="M79.11,39.5m-1.6,0a1.6,1.6 0,1 1,3.2 0a1.6,1.6 0,1 1,-3.2 0" />
+</vector>
